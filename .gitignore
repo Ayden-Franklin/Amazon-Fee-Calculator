@@ -2,7 +2,6 @@ keys.pem
 tmp
 dump.rdb
 npm-debug.log
-.env
 .ts-repl-history
 .idea/
 dist/
@@ -15,3 +14,7 @@ inject_global.ts
 test/calc/*.pdf
 test/calc/*.jpg
 test/calc/*.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
