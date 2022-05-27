@@ -4,8 +4,8 @@
   "description": "This is a project for dragon.",
   "main": "electron.js",
   "scripts": {
-    "start:main": "webpack --config ./webpack/webpack.main.dev.js && electron ./dist/electron.js",
-    "start:render": "webpack serve --config ./webpack/webpack.render.dev.js",
+    "start:main": "node init && webpack --config ./webpack/webpack.main.dev.js && electron ./dist/electron.js",
+    "start:render": "node init && webpack serve --config ./webpack/webpack.render.dev.js",
     "lint": "eslint 'app/**/*.ts' 'test/**/*.ts'",
     "test": "jest",
     "test-calc": "ts-node -r tsconfig-paths/register --transpile-only test/calc/main.ts"
